@@ -144,9 +144,25 @@ import HomePage from "./containers/HomePage"
 // export default App;
 
 
-const App =()=>{
-return <HomePage/>
+// const App =()=>{
+// return <HomePage/>
 
+// }
+
+// export default App;
+
+import { NavLink, Outlet } from "react-router-dom";
+
+export default function App() {
+  return (
+    <div>
+      <nav style={{ display: "flex", gap: "20px", marginBottom: "20px" }}>
+        <NavLink to="/">Home</NavLink>
+        <NavLink to="/about">About</NavLink>
+        <NavLink to="/posts">Posts</NavLink>
+      </nav>
+
+      <Outlet />
+    </div>
+  );
 }
-
-export default App;
